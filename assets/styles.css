@@ -24,3 +24,28 @@
 .education-card .education-degrees{background:#dbe7ff;color:#2856a8;border-radius:7px;padding:14px 16px;line-height:1.8}
 .education-degrees strong{font-weight:700}
 @media(max-width:520px){.page-intro.about-intro{padding-bottom:35px}.education-card .education-degrees{padding:12px;font-size:15px}}
+
+/* Project photography and engineering results */
+.page-intro.project-index-intro{padding:48px 0 32px}
+.project-index-intro h1{font-size:42px;margin:16px 0}
+.project-cover.project-cover-image{padding:0;background:#e7e9ed;min-height:0;height:260px;display:block}
+.project-cover-image img{width:100%;height:100%;object-fit:contain;border-radius:9px}
+.engineering-gallery{margin:48px 0 60px}
+.gallery-heading{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:22px}
+.gallery-heading h2{font-size:30px;letter-spacing:-.035em}
+.gallery-heading p{font-size:14px;color:var(--muted)}
+.engineering-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.engineering-figure{margin:0;min-width:0;background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.engineering-figure.featured-figure{grid-column:1/-1}
+.engineering-image{display:block;background:#e3e7e9;overflow:hidden}
+.engineering-image img{width:100%;height:auto;border-radius:0;transition:filter .2s}
+.engineering-image:hover img{filter:brightness(1.025)}
+.featured-figure .engineering-image{display:flex;justify-content:center;background:#e3e7e9}
+.featured-figure img{max-height:540px;object-fit:contain;width:100%;background:#e3e7e9}
+.engineering-figure figcaption{padding:21px 24px 24px}
+.engineering-figure figcaption strong{font-size:18px;font-weight:600;color:var(--navy)}
+.engineering-figure figcaption p{font-size:15px;color:var(--muted);margin:7px 0 12px;max-width:850px}
+.engineering-figure figcaption a{font-size:13px;color:var(--blue);font-weight:600}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:800px){.gallery-heading{display:block}.gallery-heading p{margin-top:10px}.engineering-grid{gap:20px}.engineering-figure figcaption{padding:18px}.project-cover.project-cover-image{height:260px}}
+@media(max-width:600px){.engineering-grid{grid-template-columns:1fr}.engineering-figure.featured-figure{grid-column:auto}.engineering-gallery{margin:36px 0 42px}.gallery-heading h2{font-size:26px}.page-intro.project-index-intro{padding:36px 0 25px}.project-index-intro h1{font-size:36px}.engineering-figure figcaption p{font-size:14px}}
