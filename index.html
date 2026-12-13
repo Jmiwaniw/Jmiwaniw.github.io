@@ -1,13 +1,41 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mechanical Engineering Portfolio | Jacob Iwaniw</title><meta name="description" content="Jacob Iwaniw — Georgia Tech mechanical engineering student working in structural analysis, mechanical design, and Python automation.">
-<meta name="theme-color" content="#174ee8"><meta property="og:title" content="Mechanical Engineering Portfolio | Jacob Iwaniw"><meta property="og:description" content="Jacob Iwaniw — Georgia Tech mechanical engineering student working in structural analysis, mechanical design, and Python automation."><meta property="og:type" content="website">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/styles.css"><script src="assets/site.js" defer></script></head>
-<body class="home-page"><a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><a class="brand" href="index.html" aria-label="Jacob Iwaniw home"><span class="brand-mark">JI<span>.</span></span><span>JACOB IWANIW</span></a><button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button><nav id="site-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="community.html">Community</a></nav></header>
-<main id="main">
-<section class="home-hero"><div class="hero-content"><h1>Jacob<br><span>Iwaniw</span></h1><p class="hero-description">Mechanical engineering student at Georgia Tech.<br> Bringing ideas to life through design, analysis, and code.</p><div class="hero-actions"><a class="button primary" href="projects.html">Explore my work</a><a class="button secondary" href="assets/Jacob_Iwaniw_Resume.pdf">View Resume <span class="file-type">PDF</span></a></div></div>
-<figure class="hero-portrait">
-  <img src="assets/jacob-portrait.jpg" alt="Jacob Iwaniw in a suit beside a bronze bull sculpture" width="2953" height="3648" fetchpriority="high">
-</figure></section></main>
-<footer class="site-footer"><span>Jacob Iwaniw <span class="footer-separator">/</span> Georgia Tech</span><div><a href="mailto:jacob.iwaniw@gmail.com">Email</a><a href="https://www.linkedin.com/in/jacobiwaniw/">LinkedIn</a><a href="assets/Jacob_Iwaniw_Resume.pdf">Resume <span class="file-type">PDF</span></a></div><span class="copyright">© <span data-year>2026</span></span></footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jacob Iwaniw | Mechanical Engineering</title>
+  <meta name="description" content="Mechanical engineering at Georgia Tech. CAD, structural analysis, wearable electronics and laboratory automation by Jacob Iwaniw.">
+  <meta name="theme-color" content="#f6f5ef">
+  <meta property="og:title" content="Jacob Iwaniw | Mechanical Engineering">
+  <meta property="og:description" content="Mechanical engineering at Georgia Tech. CAD, structural analysis, wearable electronics and laboratory automation by Jacob Iwaniw.">
+  <meta property="og:image" content="https://jmiwaniw.github.io/assets/nose-cone-exploded.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="portfolio.css?v=2026-12">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="identity" href="index.html">Jacob Iwaniw</a>
+    <button class="menu-button" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu</button>
+    <nav id="site-nav" aria-label="Main navigation"><a href="projects.html">Projects</a><a href="experience.html">Experience</a><a href="about.html">About</a><a href="community.html">Community</a><a class="resume" href="assets/Jacob_Iwaniw_Resume.pdf?v=2026-12">Résumé <small>PDF</small></a></nav>
+  </header>
+  <main id="main">
+<section class="home-intro" aria-labelledby="home-name">
+  <div class="intro-portrait"><img src="assets/jacob-portrait.jpg" width="2953" height="3648" alt="Jacob Iwaniw beside a bronze bull sculpture" fetchpriority="high" decoding="async"></div>
+  <div class="intro-copy"><h1 id="home-name">Jacob Iwaniw</h1>
+    <p>I’m a mechanical engineering student at Georgia Tech, originally from Cary, North Carolina. At Ramblin’ Rocket Club, I design hardware for our student rockets. I also enjoy building tools people can use, from captioning glasses to software that helps scientists review microscope images.</p>
+  </div>
+</section>
+<section class="featured" aria-label="Featured projects">
+  <article class="home-feature"><a class="feature-image" href="rocket-structures.html"><img src="assets/rocket-isometric.png" width="1807" height="1092" alt="Assembled SOLIDWORKS model of the rocket transition rings and spacers" fetchpriority="high" decoding="async"></a>
+    <div class="feature-copy"><p class="meta">Ramblin’ Rocket Club · Structural analysis</p><h2><a href="rocket-structures.html">Rocket transition assembly</a></h2><p>I designed the connection between two airframe sections of different diameters, then checked the components in MATLAB and the assembled structure in ANSYS.</p><a class="read" href="rocket-structures.html">See the design and analysis <span aria-hidden="true">↗</span></a></div></article>
+  <article class="home-feature"><a href="nose-cone.html" class="feature-image"><img src="assets/nose-cone-exploded.png" width="892" height="1096" alt="Three nose cone sections separated to show the mating shoulders" fetchpriority="high" decoding="async"></a>
+    <div class="feature-copy"><p class="meta">Ramblin’ Rocket Club · SOLIDWORKS</p><h2><a href="nose-cone.html">Segmented nose cone</a></h2><p>Our 3D printer had ten inches of build height. That constraint shaped where I split the model and how the pieces fit back together.</p><a class="read" href="nose-cone.html">See the CAD views <span aria-hidden="true">↗</span></a></div></article>
+</section>
+<section class="more-work"><div class="section-title"><h2>More projects</h2><a href="projects.html">Project index →</a></div>
+<a class="work-row" href="loops.html"><span>Loops translation glasses</span><small>Wearable electronics · Hack_NCState</small><b aria-hidden="true">↗</b></a><a class="work-row" href="shattuck-automation.html"><span>Microscope image analysis</span><small>Technical operations · Shattuck Labs</small><b aria-hidden="true">↗</b></a><a class="work-row" href="radiaid.html"><span>RadiAid</span><small>Computer vision · Medical imaging</small><b aria-hidden="true">↗</b></a></section></main>
+  <footer class="site-footer"><span>Jacob Iwaniw <i>/</i> Georgia Tech</span><div><a href="mailto:jacob.iwaniw@gmail.com">Email</a><a href="https://www.linkedin.com/in/jacobiwaniw/">LinkedIn</a><a href="assets/Jacob_Iwaniw_Resume.pdf?v=2026-12">Résumé (PDF)</a></div></footer>
+</body>
+</html>
